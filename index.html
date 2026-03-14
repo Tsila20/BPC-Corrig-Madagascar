@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+<meta charset="UTF-8">
+<title>BEPC Madagascar App</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#0f172a;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+h1{
+font-size:40px;
+}
+
+input{
+padding:15px;
+width:300px;
+border-radius:10px;
+border:none;
+margin-top:20px;
+}
+
+button{
+padding:15px;
+border:none;
+border-radius:10px;
+background:#22c55e;
+color:white;
+font-weight:bold;
+cursor:pointer;
+margin-left:10px;
+}
+
+.result{
+margin-top:30px;
+font-size:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>BEPC Madagascar 📚</h1>
+
+<p>Assistant BEPC Madagascar</p>
+
+<input id="question" placeholder="Apetraka eto ny question...">
+
+<button onclick="chercher()">Chercher</button>
+
+<div class="result" id="result"></div>
+
+<script>
+
+const data = {
+
+"aire cercle":"Formule aire cercle = π × r²",
+
+"triangle angle":"Somme des angles triangle = 180°",
+
+"pythagore":"Formule Pythagore : a² + b² = c²"
+
+}
+
+function chercher(){
+
+let q = document.getElementById("question").value.toLowerCase()
+
+if(data[q]){
+
+document.getElementById("result").innerHTML=data[q]
+
+}else{
+
+document.getElementById("result").innerHTML="Valiny tsy hita"
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
